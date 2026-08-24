@@ -28,11 +28,10 @@ by insisting on a separate pass.
 
 ## Install
 
-Via [skills.sh](https://skills.sh), once this repo is pushed to GitHub — replace `<owner>` with
-the GitHub username or org it's pushed under:
+Via [skills.sh](https://skills.sh):
 
 ```
-npx skills add <owner>/agent-skills
+npx skills add kzeitar/agent-skills
 ```
 
 Or copy any single skill directory into wherever your agent loads skills from.
