@@ -32,6 +32,13 @@ honest about the difference in the output itself.
      something accumulated over time (a track record, felt consequences) that a single session
      can't have.
 
+   A single source rule is often two rules wearing one sentence — an actionable core plus a felt
+   or accumulated reason for it (e.g. "you own it in production" is partly promptable — say what
+   you did, don't hide the failure — and partly structural — the actual weight of being paged for
+   your own mistake). Split these rather than filing the whole sentence under whichever category
+   its most memorable clause suggests. Losing the promptable residue to an honest structural
+   caveat is still a loss.
+
 4. **Handle each category differently in the output:**
    - Promptable rules: keep, as a numbered imperative list, one sentence each.
    - Harness rules: don't drop them — reframe as a concrete instruction to *use or create* the
