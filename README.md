@@ -28,7 +28,8 @@ by insisting on a separate pass.
 
 ## Install
 
-Via [skills.sh](https://skills.sh):
+Via [skills.sh](https://skills.sh), once this repo is pushed to GitHub — replace `<owner>` with
+the GitHub username or org it's pushed under:
 
 ```
 npx skills add <owner>/agent-skills

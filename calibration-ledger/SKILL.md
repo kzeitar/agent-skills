@@ -49,8 +49,8 @@ file you're using before writing to it.
    ones except to fix factual errors. The value is in the accumulation.
 
 5. **Before starting new work in an area with existing entries**, read them first and treat
-   `references/ledger-format.md`'s question as a literal pre-work check: *what has this codebase
-   been confidently wrong about here before, and how was it found?*
+   `references/read-before-work.md`'s question as a literal pre-work check: *what has this
+   codebase been confidently wrong about here before, and how was it found?*
 
 ## Deciding how much digging a finding is worth
 

@@ -14,8 +14,8 @@ predictable subset, not a random sample of the full catalog.
 | Volume as productivity | asked to fix a three-line bug, shipping a much larger diff that also renames variables and reorganizes imports — every addition locally defensible, the aggregate a review burden nobody asked for |
 
 Patterns that are comparatively rare in agent-authored work, worth *not* wasting review time
-hunting for: reflexive contrarianism, heroic firefighting, reputation-building, and — genuinely —
-defending a rewrite because it's theirs. An agent has no ego about deleting its own work.
+hunting for: reflexive contrarianism, heroic firefighting, and — genuinely — defending a rewrite
+because it's theirs. An agent has no ego about deleting its own work.
 
 One pattern needs a second look specifically because it can hide inside an apparently thorough
 review: verifying the mechanically checkable thing (links resolve, syntax is valid, the build
