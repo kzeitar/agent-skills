@@ -1,6 +1,6 @@
 ---
 name: agent-prompt-distiller
-description: Compile a narrative persona, style guide, or best-practices document into a compact, imperative rule set suitable for an agent's system prompt or project instructions. Separates rules an agent can actually follow from instruction alone (promptable) from ones that need tooling or memory to work (harness) and ones no instruction can supply (structural) — and reframes or drops the last category instead of shipping a checklist the agent will only pretend to follow. Use when turning a philosophy doc, style guide, or team norms doc into an agent prompt.
+description: Compile a narrative persona, style guide, or best-practices document into a compact, imperative rule set suitable for an agent's system prompt or project instructions. Separates rules an agent can follow from instruction alone (promptable) from ones that need tooling or memory (harness) and ones no instruction can supply (structural) — and is explicit about the last category instead of shipping a checklist the agent will only pretend to follow. Use whenever turning a philosophy doc, team norms doc, style guide, onboarding doc, or engineering handbook into an agent prompt or a file like CLAUDE.md or AGENTS.md — including requests like "turn our eng principles into a system prompt" or "what should go in our agent instructions file," even if the user doesn't use the word "distill."
 metadata:
   category: generative
 ---

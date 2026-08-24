@@ -1,6 +1,6 @@
 ---
 name: anti-pattern-review
-description: Review a diff, pull request, or agent session transcript for behaviors that read as competence but aren't — confident answers with no stated uncertainty, superstitious fixes, speculative generality, tests that assert on mocks, documentation standing in for simplification, and performative agreement. Must be run from a separate session or agent than the one that produced the work under review, never as a self-check in the same context. Use before merging AI-authored or human-authored changes, or when auditing an agent's session for reliability.
+description: Review a diff, pull request, or agent session transcript for behaviors that read as competence but aren't — confident answers with no stated uncertainty, superstitious fixes, speculative generality, tests that assert on mocks, documentation standing in for simplification, and performative agreement. Must run from a separate session or agent than the one that produced the work under review, never as a self-check in the same context. Use whenever a diff, PR, or agent's work needs a second pass before merging or trusting it — including requests like "review this PR," "audit this session," "sanity-check what the agent did," or "is this actually correct or does it just look finished," not only when anti-patterns are named explicitly.
 metadata:
   category: diagnostic
 ---

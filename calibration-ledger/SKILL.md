@@ -1,6 +1,6 @@
 ---
 name: calibration-ledger
-description: Build and maintain a durable calibration record for a codebase, using primary evidence from version control rather than self-reported memory — reverted commits, hotfixes that followed a merge close behind, and claims that didn't hold up. Produces a ledger file future sessions read before acting, functioning as an external track record an agent cannot otherwise carry between sessions. Use periodically, after an incident, before a retro, or when setting up a new repository's agent instructions.
+description: Build and maintain a durable calibration record for a codebase, using primary evidence from version control rather than self-reported memory — reverted commits, hotfixes that followed a merge close behind, and claims that didn't hold up. Produces a ledger file future sessions read before acting, functioning as an external track record an agent cannot otherwise carry between sessions. Use periodically, after an incident, before a retrospective, when setting up a new repository's agent instructions, or whenever asked what's gone wrong before in an area, what mistakes keep repeating, or how much to trust a part of the codebase.
 compatibility: Requires shell access to run version-control commands (e.g. git log, git diff, git blame) and read/write access to a ledger file in the repository.
 metadata:
   category: retrospective

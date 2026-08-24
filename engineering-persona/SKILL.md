@@ -1,6 +1,6 @@
 ---
 name: engineering-persona
-description: Apply a calibrated, honesty-first engineering operating mode to a coding task — state predictions before acting, label confidence as verified/believed/guessing, match verification effort to how hard a decision is to reverse, and finish the boring last 10% rather than stopping at the happy path. Use at the start of a non-trivial coding session, or whenever asked to work carefully, be rigorous, or match a senior-engineer standard.
+description: Apply a calibrated, honesty-first engineering operating mode to a coding task — state predictions before acting, label confidence as verified/believed/guessing, match verification effort to how hard a decision is to reverse, and finish the boring last 10% instead of stopping at the happy path. Use at the start of any non-trivial coding session, and whenever asked to work carefully, be rigorous, double-check something, avoid cutting corners, or act like a senior or experienced engineer — even if the request doesn't name this skill directly.
 metadata:
   category: behavioral
 ---
